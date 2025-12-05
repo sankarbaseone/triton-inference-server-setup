@@ -1,0 +1,28 @@
+name: "simple_add"
+backend: "python"
+
+input [
+  {
+    name: "INPUT0"
+    data_type: TYPE_INT32
+    dims: [ 4 ]
+  },
+  {
+    name: "INPUT1"
+    data_type: TYPE_INT32
+    dims: [ 4 ]
+  }
+]
+output [
+  {
+    name: "OUTPUT0"
+    data_type: TYPE_INT32
+    dims: [ 4 ]
+  }
+]
+
+instance_group [
+  {
+    kind: KIND_CPU
+  }
+]
